@@ -7,7 +7,7 @@ Voice pack for Tenhou: Hanyuu and Miyo lines, ripped from *Higurashi no Naku Kor
 | Cue | Female (Hanyuu) | Male (Miyo) |
 |---|---|---|
 | pon | `pon.mp3` | `pon-miyo.mp3` |
-| chi | `chi.mp3` | `chi-miyo.mp3` |
+| chi | `chi.mp3` | `chii-miyo.mp3` |
 | kan | `kan.mp3` | `kan-miyo.mp3` |
 | riichi | `riichi.mp3` | `riichi-miyo.mp3` |
 | ron | `ron.mp3` | `ron-miyo.mp3` |
