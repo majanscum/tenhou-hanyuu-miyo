@@ -25,7 +25,7 @@ Voice pack for Tenhou: Hanyuu and Miyo lines, ripped from *Higurashi no Naku Kor
 ## Notes
 
 - Volume is a single global slider; clips are loudness-normalized to -16 LUFS so they sit evenly against each other.
-- MP3 works on current desktop and mobile clients. Convert to WAV on anything ancient.
+- MP3 works on current desktop and mobile clients. Convert to WAV on anything ancient if needed.
 - Raw URLs point at the live branch, so re-uploading a file under the same name updates it immediately.
 
 ## Credits
