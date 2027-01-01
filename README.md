@@ -13,11 +13,6 @@ Voice pack for Tenhou: Hanyuu and Miyo lines, ripped from *Higurashi no Naku Kor
 | ron | `ron.mp3` | `ron-miyo.mp3` |
 | tsumo | `tsumo.mp3` | `tsumo-miyo.mp3` |
 
-## Versions
-
-- `lite.json` — Hanyuu only, on the female slots. Players with a male voice setting keep the stock sounds.
-- `full.json` — Hanyuu on female slots, Miyo on male slots. Every call at the table is replaced.
-
 ## How to use
 
 1. Go to https://tenhou.net/3/
