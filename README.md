@@ -21,7 +21,7 @@ Voice pack for Tenhou: Hanyuu and Miyo lines, ripped from *Higurashi no Naku Kor
 4. Paste link into the box:
  `https://raw.githubusercontent.com/majanscum/tenhou-hanyuu/main/lite.json`
 5. Play a hand.
-
+6.If it works enjoy, if not gg no re put issue ticket.
 ## Notes
 
 - Volume is a single global slider; clips are loudness-normalized to -16 LUFS so they sit evenly against each other.
